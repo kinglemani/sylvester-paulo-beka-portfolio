@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+@import "tailwindcss";
+
+@theme {
+	/* Brand colours */
+	--color-page: #0b1428;
+	--color-surface: #1b2940;
+	--color-accent: #3984f6;
+	--color-growth: #55a878;
+
+	/* Text colours */
+	--color-heading: #f4f6fa;
+	--color-body: #aab5c5;
+
+	/* Supporting colours */
+	--color-border: rgba(170, 181, 197, 0.15);
+
+	/* Typography */
+	--font-display: "Manrope", sans-serif;
+	--font-body: "Inter", sans-serif;
+}
+
+@layer base {
+	html {
+		scroll-behavior: smooth;
+	}
+
+	body {
+		margin: 0;
+		min-width: 320px;
+		background-color: var(--color-page);
+		color: var(--color-heading);
+		font-family: var(--font-body);
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		font-family: var(--font-display);
+	}
+
+	::selection {
+		background-color: var(--color-accent);
+		color: white;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html {
+		scroll-behavior: auto;
+	}
+}
+
+/* Hero entrance animations */
+@keyframes hero-enter {
+	from {
+		opacity: 0;
+		transform: translateY(24px);
+	}
+
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}
+
+.hero-enter {
+	opacity: 0;
+	animation: hero-enter 800ms ease-out forwards;
+}
+
+.hero-delay-1 {
+	animation-delay: 150ms;
+}
+
+.hero-delay-2 {
+	animation-delay: 300ms;
+}
+
+.hero-delay-3 {
+	animation-delay: 450ms;
+}
+
+.hero-delay-4 {
+	animation-delay: 600ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.hero-enter {
+		opacity: 1;
+		animation: none;
+		transform: none;
+	}
+}
+
+/* Reusable scroll reveal system */
+
+.reveal {
+	opacity: 0;
+	transition:
+		opacity 700ms ease-out,
+		transform 700ms cubic-bezier(0.22, 1, 0.36, 1);
+	transition-delay: var(--reveal-delay, 0ms);
+	will-change: opacity, transform;
+}
+
+.reveal-up {
+	transform: translateY(32px);
+}
+
+.reveal-down {
+	transform: translateY(-32px);
+}
+
+.reveal-left {
+	transform: translateX(32px);
+}
+
+.reveal-right {
+	transform: translateX(-32px);
+}
+
+.reveal.is-visible {
+	opacity: 1;
+	transform: translate(0, 0);
+	will-change: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.reveal,
+	.reveal-up,
+	.reveal-down,
+	.reveal-left,
+	.reveal-right {
+		opacity: 1;
+		transform: none;
+		transition: none;
+		will-change: auto;
+	}
+}
