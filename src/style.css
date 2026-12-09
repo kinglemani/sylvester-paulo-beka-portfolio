@@ -2,24 +2,46 @@
 
 @import "tailwindcss";
 
-@theme {
-	/* Brand colours */
+/* @theme {
+	Brand colours
 	--color-page: #0b1428;
 	--color-surface: #1b2940;
 	--color-accent: #3984f6;
 	--color-growth: #55a878;
-
-	/* Text colours */
+	
+	Text colours
 	--color-heading: #f4f6fa;
 	--color-body: #aab5c5;
-
-	/* Supporting colours */
+	
+	Supporting colours
 	--color-border: rgba(170, 181, 197, 0.15);
-
-	/* Typography */
+	
+	Typography
 	--font-display: "Manrope", sans-serif;
 	--font-body: "Inter", sans-serif;
+} */
+
+
+@theme {
+	/* Brand colours */
+	--color-page: #101A16;
+	--color-surface: #1C2A23;
+	
+	--color-accent: #C5A15B;
+	--color-growth: #79A98B;
+	
+	/* Text colours */
+  --color-heading: #F4F3ED;
+  --color-body: #B3BDB5;
+  
+  /* Supporting colours */
+  --color-border: rgba(179, 189, 181, 0.15);
+  
+  /* Typography */
+  --font-display: "Manrope", sans-serif;
+  --font-body: "Inter", sans-serif;
 }
+
 
 @layer base {
 	html {
