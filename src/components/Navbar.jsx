@@ -11,6 +11,34 @@ const navLinks = [
 	{ label: "Contact", href: "#contact" },
 ];
 
+function MenuIcon({ open }) {
+	return open ? (
+		<svg
+			aria-hidden="true"
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			strokeWidth="2"
+			strokeLinecap="round"
+			className="h-6 w-6"
+		>
+			<path d="M18 6 6 18M6 6l12 12" />
+		</svg>
+	) : (
+		<svg
+			aria-hidden="true"
+			viewBox="0 0 24 24"
+			fill="none"
+			stroke="currentColor"
+			strokeWidth="2"
+			strokeLinecap="round"
+			className="h-6 w-6"
+		>
+			<path d="M4 7h16M4 12h16M4 17h16" />
+		</svg>
+	);
+}
+
 function Navbar() {
 	const [scrolled, setScrolled] = useState(false);
 	const [menuOpen, setMenuOpen] = useState(false);
@@ -36,18 +64,18 @@ function Navbar() {
 	return (
 		<header
 			className={`fixed inset-x-0 top-0 z-50 border-b transition-all duration-300 ${
-				scrolled
+				scrolled || menuOpen
 					? "border-white/10 bg-page/95 shadow-lg shadow-black/10 backdrop-blur-md"
 					: "border-transparent bg-transparent"
 			}`}
 		>
 			<nav
-				className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10"
+				className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 sm:px-6 sm:py-4 lg:px-10 lg:py-5"
 				aria-label="Main navigation"
 			>
 				<a
 					href="#home"
-					className="font-display text-2xl font-extrabold tracking-tight text-heading"
+					className="font-display text-xl font-extrabold tracking-tight text-heading sm:text-2xl"
 					onClick={closeMenu}
 				>
 					SPB<span className="text-accent">.</span>
@@ -69,24 +97,22 @@ function Navbar() {
 
 				<button
 					type="button"
-					className="flex h-10 w-10 items-center justify-center rounded-lg text-heading hover:bg-white/10 lg:hidden"
+					className="flex h-10 w-10 items-center justify-center rounded-lg text-heading transition-colors hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent lg:hidden"
 					aria-label={menuOpen ? "Close menu" : "Open menu"}
 					aria-expanded={menuOpen}
 					aria-controls="mobile-navigation"
 					onClick={() => setMenuOpen(!menuOpen)}
 				>
-					<span className="text-2xl" aria-hidden="true">
-						{menuOpen ? "×" : "☰"}
-					</span>
+					<MenuIcon open={menuOpen} />
 				</button>
 			</nav>
 
 			{menuOpen && (
 				<div
 					id="mobile-navigation"
-					className="border-t border-white/10 bg-page px-6 py-6 lg:hidden"
+					className="border-t border-white/10 bg-page px-5 py-5 sm:px-6 sm:py-6 lg:hidden"
 				>
-					<div className="flex flex-col gap-5">
+					<div className="flex flex-col gap-4">
 						{navLinks.map((link) => (
 							<a
 								key={link.href}
