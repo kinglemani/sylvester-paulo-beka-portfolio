@@ -6,8 +6,8 @@ const experiences = [
 		category: "REAL ESTATE",
 		title: "Billionaire Properties Ltd",
 		description:
-			"Co-founder and CEO, pursuing entrepreneurial opportunities in the property sector.",
-		status: "Co-founder & CEO",
+			"Founded and independently owned by Sylvester Paulo Beka, who leads the company as its CEO.",
+		status: "Founder, Sole Shareholder & CEO",
 	},
 	{
 		period: "02",

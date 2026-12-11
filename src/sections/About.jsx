@@ -79,13 +79,13 @@ function About() {
 
 							<Reveal delay={300}>
 								<p className="mt-6 leading-8 text-body">
-									He is the Co-founder and CEO of Billionaire
-									Properties Ltd and Right Choice Furniture,
-									as well as the Co-founder and Managing
-									Director of S&P Agro Hub. Across these
-									ventures, he continues to pursue his
-									entrepreneurial ambitions and explore
-									opportunities for growth.
+									He is the Founder, Sole Shareholder and CEO
+									of Billionaire Properties Ltd, Co-founder
+									and CEO of Right Choice Furniture, and
+									Co-founder and Managing Director of S&P Agro
+									Hub. Across these ventures, he continues to
+									pursue his entrepreneurial ambitions and
+									explore opportunities for growth.
 								</p>
 							</Reveal>
 

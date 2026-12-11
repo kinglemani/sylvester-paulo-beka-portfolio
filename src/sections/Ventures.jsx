@@ -6,10 +6,10 @@ const ventures = [
 	{
 		number: "01",
 		name: "Billionaire Properties Ltd",
-		role: "Co-founder & CEO",
+		role: "Founder, Sole Shareholder & CEO",
 		subtitle: "Building possibilities.",
 		description:
-			"A venture in the property sector, reflecting an interest in real estate opportunities, investment and long-term value creation.",
+			"Founded and independently owned by Sylvester Paulo Beka, the company represents his entrepreneurial interests in the property sector.",
 		category: "REAL ESTATE",
 		image: realEstateImage,
 		imageAlt:
