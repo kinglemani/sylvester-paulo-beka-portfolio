@@ -3,21 +3,21 @@ import Reveal from "../components/Reveal";
 const leadershipAreas = [
 	{
 		number: "01",
-		title: "Civic Engagement",
+		title: "Resources & Mobilisation",
 		description:
-			"Encouraging responsible citizenship, constructive dialogue and active participation in matters that shape society.",
+			"Serving as Director of Resources and Mobilisation at Nzika Coalition, with a leadership role focused on resources and mobilisation.",
 	},
 	{
 		number: "02",
-		title: "Youth Empowerment",
+		title: "Civic Engagement",
 		description:
-			"Supporting conversations and opportunities that encourage young people to develop skills, take initiative and contribute to their communities.",
+			"An interest in responsible citizenship, constructive dialogue and active participation in matters that shape society.",
 	},
 	{
 		number: "03",
-		title: "Community Leadership",
+		title: "Public Participation",
 		description:
-			"Promoting collaboration, shared responsibility and meaningful participation in community development.",
+			"Valuing collaboration, shared responsibility and opportunities for people to contribute to conversations about societal progress.",
 	},
 ];
 
@@ -40,9 +40,9 @@ function Leadership() {
 						</h2>
 
 						<p className="mt-6 max-w-2xl text-base leading-relaxed text-body sm:text-lg">
-							Leadership is more than holding a position. It is
-							about responsibility, participation and creating
-							opportunities for meaningful progress.
+							Leadership also means taking responsibility beyond
+							the business environment and engaging with the
+							issues that shape society.
 						</p>
 					</div>
 				</Reveal>
@@ -56,15 +56,23 @@ function Leadership() {
 								SPB
 							</span>
 
-							<h3 className="font-display text-2xl font-semibold text-heading sm:text-3xl">
-								A commitment to positive change.
+							<p className="mb-4 text-xs font-bold uppercase tracking-[0.2em] text-growth">
+								Confirmed Leadership Role
+							</p>
+
+							<h3 className="font-display text-2xl font-semibold leading-snug text-heading sm:text-3xl">
+								Director of Resources and Mobilisation
 							</h3>
 
+							<p className="mt-3 text-lg font-medium text-accent">
+								Nzika Coalition
+							</p>
+
 							<p className="mt-5 leading-relaxed text-body">
-								Through civic engagement, entrepreneurship and
-								community-oriented initiatives, the goal is to
-								contribute to a society where people have the
-								opportunity to participate, grow and succeed.
+								Alongside his entrepreneurial pursuits,
+								Sylvester holds a leadership position at Nzika
+								Coalition, reflecting his involvement in civic
+								and organisational leadership.
 							</p>
 						</div>
 					</Reveal>

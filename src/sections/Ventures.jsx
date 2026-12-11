@@ -5,24 +5,37 @@ import realEstateImage from "../assets/images/real-estate.webp";
 const ventures = [
 	{
 		number: "01",
-		name: "Agribusiness",
-		subtitle: "Growing opportunities.",
-		description:
-			"Exploring agricultural opportunities that support sustainable growth, economic participation and long-term value creation.",
-		category: "AGRICULTURE",
-		image: agribusinessImage,
-		imageAlt: "Rows of crops growing inside a commercial greenhouse",
-	},
-	{
-		number: "02",
-		name: "Real Estate",
+		name: "Billionaire Properties Ltd",
+		role: "Co-founder & CEO",
 		subtitle: "Building possibilities.",
 		description:
-			"Focused on the potential of property investment and development to create lasting value and meaningful opportunities.",
-		category: "PROPERTY & DEVELOPMENT",
+			"A venture in the property sector, reflecting an interest in real estate opportunities, investment and long-term value creation.",
+		category: "REAL ESTATE",
 		image: realEstateImage,
 		imageAlt:
 			"Contemporary residential buildings in a landscaped development",
+	},
+	{
+		number: "02",
+		name: "Right Choice Furniture",
+		role: "Co-founder & CEO",
+		subtitle: "Creating spaces.",
+		description:
+			"A business venture in the furniture sector, bringing together entrepreneurship and an interest in the spaces people live and work in.",
+		category: "FURNITURE",
+		image: realEstateImage,
+		imageAlt: "Contemporary interior space with modern furniture",
+	},
+	{
+		number: "03",
+		name: "S&P Agro Hub",
+		role: "Co-founder & Managing Director",
+		subtitle: "Growing opportunities.",
+		description:
+			"A venture in agribusiness, reflecting an interest in agricultural opportunities and their potential for economic growth.",
+		category: "AGRIBUSINESS",
+		image: agribusinessImage,
+		imageAlt: "Rows of crops growing inside a commercial greenhouse",
 	},
 ];
 
@@ -45,22 +58,23 @@ function Ventures() {
 						</h2>
 
 						<p className="mt-5 text-base leading-relaxed text-body sm:text-lg">
-							Exploring opportunities, creating value and
-							contributing to sustainable economic growth.
+							Three business ventures driven by an entrepreneurial
+							outlook and an interest in creating opportunities
+							across different sectors.
 						</p>
 					</div>
 				</Reveal>
 
 				{/* Venture cards */}
-				<div className="grid grid-cols-1 gap-7 md:grid-cols-2">
+				<div className="grid grid-cols-1 gap-7 md:grid-cols-2 xl:grid-cols-3">
 					{ventures.map((venture, index) => (
 						<Reveal
 							key={venture.number}
-							direction={index === 0 ? "left" : "right"}
-							delay={index * 150}
+							direction={index % 2 === 0 ? "left" : "right"}
+							delay={index * 120}
 						>
-							<article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-page p-8 transition-all duration-500 hover:-translate-y-2 hover:border-accent/50 sm:p-10">
-								<div className="-mx-8 -mt-8 mb-8 overflow-hidden sm:-mx-10 sm:-mt-10">
+							<article className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-page p-7 transition-all duration-500 hover:-translate-y-2 hover:border-accent/50 sm:p-8">
+								<div className="-mx-7 -mt-7 mb-7 overflow-hidden sm:-mx-8 sm:-mt-8">
 									<img
 										src={venture.image}
 										alt={venture.imageAlt}
@@ -70,8 +84,8 @@ function Ventures() {
 									/>
 								</div>
 
-								<div className="mb-12 flex items-center justify-between">
-									<span className="text-sm font-semibold tracking-widest text-growth">
+								<div className="mb-8 flex items-center justify-between gap-3">
+									<span className="text-xs font-semibold tracking-widest text-growth">
 										{venture.category}
 									</span>
 
@@ -80,21 +94,25 @@ function Ventures() {
 									</span>
 								</div>
 
-								<div className="mt-auto">
-									<h3 className="font-display text-3xl font-bold text-heading sm:text-4xl">
+								<div className="flex flex-1 flex-col">
+									<h3 className="font-display text-2xl font-bold leading-tight text-heading sm:text-3xl">
 										{venture.name}
 									</h3>
 
-									<p className="mt-3 text-lg font-medium text-accent">
+									<p className="mt-3 text-sm font-semibold text-accent">
+										{venture.role}
+									</p>
+
+									<p className="mt-5 text-lg font-medium text-heading">
 										{venture.subtitle}
 									</p>
 
-									<p className="mt-5 max-w-lg text-base leading-relaxed text-body">
+									<p className="mt-3 text-sm leading-7 text-body">
 										{venture.description}
 									</p>
 								</div>
 
-								<div className="mt-9 h-px w-full bg-border transition-colors duration-300 group-hover:bg-accent/50" />
+								<div className="mt-8 h-px w-full bg-border transition-colors duration-300 group-hover:bg-accent/50" />
 							</article>
 						</Reveal>
 					))}

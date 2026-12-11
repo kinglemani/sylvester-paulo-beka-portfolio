@@ -3,27 +3,35 @@ import Reveal from "../components/Reveal";
 const experiences = [
 	{
 		period: "01",
-		category: "ENTREPRENEURSHIP",
-		title: "Building Business Opportunities",
+		category: "REAL ESTATE",
+		title: "Billionaire Properties Ltd",
 		description:
-			"Exploring opportunities in agribusiness and real estate, with a focus on sustainable growth, enterprise and economic participation.",
-		status: "Professional Journey",
+			"Co-founder and CEO, pursuing entrepreneurial opportunities in the property sector.",
+		status: "Co-founder & CEO",
 	},
 	{
 		period: "02",
-		category: "LEADERSHIP",
-		title: "Leadership & Civic Engagement",
+		category: "FURNITURE",
+		title: "Right Choice Furniture",
 		description:
-			"Engaging in conversations and activities centred on leadership, civic responsibility and meaningful participation in society.",
-		status: "Leadership",
+			"Co-founder and CEO, bringing an entrepreneurial perspective to the furniture business.",
+		status: "Co-founder & CEO",
 	},
 	{
 		period: "03",
-		category: "COMMUNITY",
-		title: "Youth & Community Development",
+		category: "AGRIBUSINESS",
+		title: "S&P Agro Hub",
 		description:
-			"Supporting ideas and initiatives that encourage youth participation, skills development and opportunities for communities.",
-		status: "Community Impact",
+			"Co-founder and Managing Director, contributing to the leadership of an agribusiness venture.",
+		status: "Co-founder & Managing Director",
+	},
+	{
+		period: "04",
+		category: "CIVIC LEADERSHIP",
+		title: "Nzika Coalition",
+		description:
+			"Serving in a leadership capacity focused on resources and mobilisation within the coalition.",
+		status: "Director of Resources and Mobilisation",
 	},
 ];
 
@@ -37,7 +45,7 @@ function Experience() {
 				<Reveal>
 					<div className="mb-16 max-w-2xl">
 						<p className="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-growth">
-							Experience & Achievements
+							Professional Journey
 						</p>
 
 						<h2 className="text-3xl font-bold leading-tight tracking-tight text-heading sm:text-4xl lg:text-5xl">
@@ -46,8 +54,9 @@ function Experience() {
 						</h2>
 
 						<p className="mt-6 text-base leading-8 text-body sm:text-lg">
-							Every step represents an opportunity to learn, lead
-							and create meaningful progress.
+							An overview of Sylvester Paulo Beka's business
+							ventures and leadership involvement across different
+							sectors.
 						</p>
 					</div>
 				</Reveal>
@@ -83,7 +92,7 @@ function Experience() {
 											{experience.description}
 										</p>
 
-										<div className="mt-6 inline-flex rounded-full border border-border px-4 py-2 text-xs font-medium text-body">
+										<div className="mt-6 inline-flex max-w-full rounded-full border border-border px-4 py-2 text-xs font-medium leading-relaxed text-body">
 											{experience.status}
 										</div>
 									</div>

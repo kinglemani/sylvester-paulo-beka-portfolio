@@ -8,7 +8,7 @@ const initiatives = [
 		number: "01",
 		title: "Youth Empowerment",
 		description:
-			"Encouraging skills development, mentorship and opportunities that help young people become active contributors to society.",
+			"Advocating for opportunities that help young people develop practical skills, embrace entrepreneurship and take an active role in shaping their futures.",
 		tag: "YOUTH DEVELOPMENT",
 		image: youthImage,
 		imageAlt: "Young people participating in a practical skills workshop",
@@ -17,7 +17,7 @@ const initiatives = [
 		number: "02",
 		title: "Community Development",
 		description:
-			"Promoting collaboration and community participation in initiatives that support meaningful local progress.",
+			"Encouraging civic participation, collaboration and shared responsibility as important foundations for stronger, more engaged communities.",
 		tag: "COMMUNITY",
 		image: communityImage,
 		imageAlt: "Community members collaborating on a development activity",
@@ -26,7 +26,7 @@ const initiatives = [
 		number: "03",
 		title: "Economic Opportunity",
 		description:
-			"Exploring ways entrepreneurship, employment and sustainable livelihoods can contribute to economic growth.",
+			"Supporting a vision where entrepreneurship, investment and employment opportunities contribute to sustainable economic participation and growth.",
 		tag: "ECONOMIC GROWTH",
 		image: economicImage,
 		imageAlt: "Young entrepreneurs participating in a business workshop",
@@ -52,14 +52,15 @@ function Initiatives() {
 						</h2>
 
 						<p className="mt-6 max-w-2xl text-base leading-relaxed text-body sm:text-lg">
-							Meaningful development begins when people have the
-							opportunity to participate, build skills and create
-							better possibilities for their communities.
+							Development is about more than ambition. It is about
+							creating an environment where people can build
+							skills, pursue opportunities and participate in
+							shaping their communities.
 						</p>
 					</div>
 				</Reveal>
 
-				{/* Initiative cards */}
+				{/* Areas of interest */}
 				<div className="grid grid-cols-1 gap-6 xl:grid-cols-3">
 					{initiatives.map((initiative, index) => (
 						<Reveal
@@ -78,8 +79,8 @@ function Initiatives() {
 									/>
 								</div>
 
-								<div className="mb-12 flex items-center justify-between">
-									<span className="text-sm font-semibold tracking-widest text-growth">
+								<div className="mb-12 flex items-center justify-between gap-3">
+									<span className="text-xs font-semibold tracking-widest text-growth">
 										{initiative.tag}
 									</span>
 

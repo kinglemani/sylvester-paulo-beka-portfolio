@@ -30,15 +30,16 @@ function Hero() {
 					</h1>
 
 					<p className="hero-enter hero-delay-2 mt-6 max-w-xl text-[15px] leading-7 text-body sm:mt-7 sm:text-lg sm:leading-8">
-						I'm Sylvester Paulo Beka — an entrepreneur, investor and
-						community advocate passionate about creating
-						opportunities and contributing to meaningful
-						development.
+						I'm Sylvester Paulo Beka, a young Malawian based in
+						Rashidiya, Dubai. I'm an entrepreneur and investor,
+						serving as Co-founder and CEO of Billionaire Properties
+						Ltd, Co-founder and CEO of Right Choice Furniture, and
+						Co-founder and Managing Director of S&P Agro Hub.
 					</p>
 
 					<div className="hero-enter hero-delay-3 mt-7 flex flex-wrap gap-3 sm:mt-9 sm:gap-4">
 						<Button href="#about">
-							Explore My Journey
+							Investment & Partnerships
 							<span aria-hidden="true">↗</span>
 						</Button>
 
@@ -61,7 +62,7 @@ function Hero() {
 						<span className="h-1 w-1 rounded-full bg-growth" />
 
 						<span className="text-sm font-semibold text-heading">
-							Advocate
+							Business Leader
 						</span>
 					</div>
 				</div>

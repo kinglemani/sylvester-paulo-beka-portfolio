@@ -6,19 +6,19 @@ const values = [
 		number: "01",
 		title: "Entrepreneurship",
 		description:
-			"Exploring ideas and opportunities that can create sustainable economic value.",
+			"Building and exploring business opportunities through ventures in property, furniture and agribusiness.",
 	},
 	{
 		number: "02",
 		title: "Leadership",
 		description:
-			"Encouraging responsibility, initiative and meaningful participation in society.",
+			"Taking on leadership responsibilities across business and civic engagement, with an interest in meaningful participation.",
 	},
 	{
 		number: "03",
-		title: "Community",
+		title: "Opportunity",
 		description:
-			"Supporting conversations and initiatives focused on opportunity and development.",
+			"Championing ambition, strategic partnerships and opportunities that can contribute to economic and community development.",
 	},
 ];
 
@@ -39,7 +39,7 @@ function About() {
 							<div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-white/10 bg-surface">
 								<img
 									src={aboutPhoto}
-									alt="A professional moment representing Sylvester's work and interests"
+									alt="A professional portrait representing Sylvester Paulo Beka"
 									className="h-full w-full object-cover"
 									loading="lazy"
 									decoding="async"
@@ -70,29 +70,33 @@ function About() {
 						<div className="lg:pt-12">
 							<Reveal delay={200}>
 								<p className="text-lg leading-9 text-heading">
-									A person's identity goes beyond their titles
-									and professional achievements. It is also
-									shaped by their experiences, values,
-									ambitions and the impact they hope to make.
+									Based in Rashidiya, Dubai, Sylvester Paulo
+									Beka is a young Malawian entrepreneur and
+									investor with interests spanning business,
+									leadership and community development.
 								</p>
 							</Reveal>
 
 							<Reveal delay={300}>
 								<p className="mt-6 leading-8 text-body">
-									Sylvester Paulo Beka is an entrepreneur,
-									investor and socio-religious and political
-									activist whose interests include
-									entrepreneurship, community engagement and
-									meaningful development.
+									He is the Co-founder and CEO of Billionaire
+									Properties Ltd and Right Choice Furniture,
+									as well as the Co-founder and Managing
+									Director of S&P Agro Hub. Across these
+									ventures, he continues to pursue his
+									entrepreneurial ambitions and explore
+									opportunities for growth.
 								</p>
 							</Reveal>
 
 							<Reveal delay={400}>
 								<p className="mt-6 leading-8 text-body">
-									This platform provides an introduction to
-									his journey, professional interests,
-									initiatives and vision for creating
-									opportunities.
+									Beyond business, he serves as Director of
+									Resources and Mobilisation at Nzika
+									Coalition. His broader interests include
+									strategic partnerships, investment and
+									creating opportunities that contribute to
+									meaningful development.
 								</p>
 							</Reveal>
 						</div>
