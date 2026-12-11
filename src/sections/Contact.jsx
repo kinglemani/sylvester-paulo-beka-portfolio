@@ -81,18 +81,26 @@ function Contact() {
 				<Reveal direction="right">
 					<div>
 						<p className="mb-4 text-sm font-semibold uppercase tracking-[0.25em] text-growth">
-							Get In Touch
+							Investment & Partnerships
 						</p>
 
 						<h2 className="text-4xl font-bold leading-tight tracking-tight text-heading sm:text-5xl lg:text-6xl">
-							Let's create something{" "}
-							<span className="text-accent">meaningful.</span>
+							Let's build{" "}
+							<span className="text-accent">what's next.</span>
 						</h2>
 
 						<p className="mt-6 max-w-lg text-base leading-8 text-body sm:text-lg">
-							Whether it's a business opportunity, a collaboration
-							or a conversation about creating positive change,
-							I'd be glad to connect.
+							I'm open to connecting with investors, entrepreneurs
+							and organisations interested in exploring business
+							opportunities, strategic partnerships and ideas with
+							the potential to create meaningful value.
+						</p>
+
+						<p className="mt-5 max-w-lg text-base leading-8 text-body sm:text-lg">
+							Whether you have an investment proposition, a
+							collaboration in mind or simply want to start a
+							professional conversation, I'd be glad to hear from
+							you.
 						</p>
 					</div>
 				</Reveal>
@@ -105,17 +113,18 @@ function Contact() {
 						</p>
 
 						<h3 className="mt-4 text-2xl font-bold text-heading sm:text-3xl">
-							Have an idea in mind?
+							Have an opportunity to discuss?
 						</h3>
 
 						<p className="mt-4 text-sm leading-7 text-body sm:text-base">
-							Reach out to discuss opportunities, partnerships and
-							shared interests.
+							Get in touch to explore investment interests,
+							business partnerships or potential areas of
+							collaboration.
 						</p>
 
 						<div className="mt-8">
 							<Button href="#contact-details">
-								Get In Touch
+								Discuss an Opportunity
 							</Button>
 						</div>
 
